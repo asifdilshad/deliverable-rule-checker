@@ -1,0 +1,13 @@
+{
+  "name": "Blog post pre-review",
+  "rules": [
+    {"id": "title-length", "check": "title_length", "min": 25, "max": 62},
+    {"id": "meta-description-length", "check": "meta_description_length", "min": 110, "max": 160},
+    {"id": "one-h1", "check": "single_h1"},
+    {"id": "template-version", "check": "template_version", "expected": "v3"},
+    {"id": "disclaimer", "check": "required_text", "text": "Results vary by site"},
+    {"id": "no-placeholders", "check": "forbidden_text", "text": ["lorem ipsum", "TODO", "[client name]"]},
+    {"id": "schema-parses", "check": "jsonld_valid", "required": false},
+    {"id": "links-respond", "check": "links_ok", "timeout": 10}
+  ]
+}
