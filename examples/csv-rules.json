@@ -1,0 +1,8 @@
+{
+  "name": "Report data pull",
+  "rules": [
+    {"id": "columns", "check": "csv_required_columns", "columns": ["page", "clicks", "ctr"]},
+    {"id": "ctr-range", "check": "csv_range", "column": "ctr", "min": 0, "max": 1},
+    {"id": "clicks-range", "check": "csv_range", "column": "clicks", "min": 0}
+  ]
+}
