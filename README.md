@@ -1,5 +1,7 @@
 # Deliverable rule checker
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683647.svg)](https://doi.org/10.5281/zenodo.24683647)
+
 A small command-line tool that runs written-down rules against an SEO, AEO or GEO deliverable before a senior reviewer sees it.
 
 It is the practical version of one idea from [AI SEO automation: start with the 70 percent of review time that is rule checking](https://asifdilshad.com/posts/ai-seo-automation): sort review work into rule checks (a right answer you can write down in advance) and judgment calls (it depends on the client), and automate the first kind only.
@@ -131,3 +133,7 @@ MIT. See [LICENSE](LICENSE).
 ## Author
 
 [Asif Dilshad](https://asifdilshad.com), SEO & AEO / GEO operations and fulfillment consultant for agencies.
+
+## Cite this
+
+Dilshad, A. (2026). Deliverable rule checker (v1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24683647
